@@ -1,0 +1,41 @@
+/* Footer Styling */
+.footer {
+    background-color: #2c3e50;
+    padding: 40px 0;
+    color: white;
+}
+
+/* Footer Title */
+.footer-title {
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+/* Social Icons */
+.social-links a {
+    color: white;
+    font-size: 28px;
+    margin: 0 15px;
+    display: inline-block;
+    transition: transform 0.3s, color 0.3s;
+}
+
+/* Hover Effects */
+.social-links a:hover {
+    color: #1abc9c;
+    transform: scale(1.2);
+}
+
+/* Footer Text */
+.footer-text {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+    .social-links a {
+        margin: 0 10px;
+        font-size: 24px;
+    }
+}

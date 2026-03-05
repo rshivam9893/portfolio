@@ -1,0 +1,40 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="{% static 'CSS/home.css' %}">
+</head>
+<body>
+
+    {% include 'nav.html' %}
+
+    <!-- ===== Hero Section ===== -->
+    <section class="hero">
+        <div class="hero-content">
+
+            <div class="hero-image">
+                <img src="{% static 'image/shivam photo.jpeg' %}" alt="Profile Image">
+            </div>
+
+            <div class="hero-text">
+                <h1>Hi, I'm <span>Shivam Rawat</span></h1>
+                <hr>
+                <p>Django Developer | Python Enthusiast | Web Developer</p>
+
+                <a href="{% static 'file/SHIVAM-RAWAT Resume.pdf' %}" download>
+                    <button class="btn">Download Resume</button>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    {% include 'footer.html' %}
+
+</body>
+</html>

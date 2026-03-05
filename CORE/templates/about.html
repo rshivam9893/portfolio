@@ -1,0 +1,72 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+    <link rel="stylesheet" href="{% static 'CSS/about.css' %}">
+</head>
+<body>
+
+{% include 'nav.html' %}
+
+<section class="about">
+
+    <h1>About Me</h1>
+
+    <!-- Who I Am -->
+    <div class="about-card">
+        <h2>Who I Am</h2>
+        <p>
+            I am <strong>Shivam Rawat</strong>, a passionate Django and Python developer
+            with hands-on experience in building responsive web applications.
+            I enjoy solving real-world problems using clean and scalable code.
+        </p>
+    </div>
+
+    <!-- Tech Stack -->
+    <div class="about-card">
+        <h2>Tech Stack</h2>
+        <div class="tech-grid">
+            <img src="{% static 'image/python.jpeg' %}" alt="Python">
+            <img src="{% static 'image/django.jpeg' %}" alt="Django">
+            <img src="{% static 'image/html.jpeg' %}" alt="HTML">
+            <img src="{% static 'image/git.jpeg' %}" alt="Git">
+            <img src="{% static 'image/github.jpeg' %}" alt="GitHub">
+            <img src="{% static 'image/numpy.jpeg' %}" alt="NumPy">
+            <img src="{% static 'image/pandas.jpeg' %}" alt="Pandas">
+        </div>
+    </div>
+
+    <!-- Internship -->
+    <div class="about-card">
+        <h2>Internship & Training</h2>
+        <p>
+            Completed internship and professional training in
+            <strong>Python and Django Development</strong>, working on
+            real-time projects, backend logic, and database design.
+        </p>
+    </div>
+
+    <!-- Experience -->
+    <div class="about-card">
+        <h2>Experience</h2>
+        <p>
+            Hands-on experience in CRUD applications, authentication systems,
+            responsive UI designs, and RESTful APIs using Django.
+        </p>
+    </div>
+
+    <!-- Download -->
+    <div class="download">
+        <a href="{% static 'file/shivam python cv.pdf' %}" download>
+            <button class="btn">Download Resume</button>
+        </a>
+    </div>
+
+</section>
+
+{% include 'footer.html' %}
+</body>
+</html>

@@ -1,0 +1,141 @@
+/* ===== Global Styles ===== */
+body {
+    background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ===== Certificate Section ===== */
+.Certificate {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 40px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* ===== Card Style (VERTICAL) ===== */
+.card {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 0; /* remove padding to align image properly */
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.1);
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column; /* vertical layout */
+}
+
+/* Hover Animation (Dark Blue) */
+.card:hover {
+    background: #0d47a1; /* dark blue */
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 20px 45px rgba(13, 71, 161, 0.4);
+}
+
+/* ===== Image ===== */
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+/* Image zoom on hover */
+.card:hover img {
+    transform: scale(1.08);
+}
+
+/* ===== Card Content Wrapper ===== */
+.card h3,
+.card p,
+.card .tech {
+    padding: 0 18px;
+}
+
+/* ===== Title ===== */
+.card h3 {
+    margin-top: 16px;
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: #0d47a1;
+    transition: color 0.3s ease;
+}
+
+/* Title color on hover */
+.card:hover h3 {
+    color: #ffffff;
+}
+
+/* ===== Description ===== */
+.card p {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 10px;
+    transition: color 0.3s ease;
+}
+
+.card:hover p {
+    color: #e3f2fd;
+}
+
+/* ===== Tech Stack ===== */
+.tech {
+    margin: 14px 18px 20px;
+    padding: 8px 14px;
+    background: #e3f2fd;
+    color: #0d47a1;
+    font-size: 0.85rem;
+    border-radius: 20px;
+    display: inline-block;
+    width: fit-content;
+    transition: all 0.3s ease;
+}
+
+/* Tech hover */
+.card:hover .tech {
+    background: #1565c0;
+    color: #ffffff;
+}
+
+/* ===== Empty Message ===== */
+.no-certificate {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #0d47a1;
+}
+
+/* ===== Animations ===== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== Responsive Adjustments ===== */
+@media (max-width: 768px) {
+    .Certificate {
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .card img {
+        height: 180px;
+    }
+}
+
+@media (max-width: 480px) {
+    .card h3 {
+        font-size: 1.15rem;
+    }
+
+    .card p {
+        font-size: 0.9rem;
+    }
+}

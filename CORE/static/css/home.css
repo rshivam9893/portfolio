@@ -1,0 +1,131 @@
+/* ===== Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* ===== Hero Content ===== */
+.hero-content {
+    max-width: 1100px;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    color: white;
+}
+
+/* ===== Image ===== */
+.hero-image img {
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #3b82f6;
+    box-shadow: 0 8px 18px rgba(221, 198, 198, 0.5);
+    transition: transform 0.4s ease;
+}
+
+.hero-image img:hover {
+    transform: scale(1.05);
+}
+
+/* ===== Text ===== */
+.hero-text h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero-text h1 span {
+    color: #d9e2ef;
+}
+
+.hero-text hr {
+    width: 80px;
+    height: 4px;
+    background-color: #3b82f6;
+    border: none;
+    margin: 15px 0;
+}
+
+.hero-text p {
+    font-size: 20px;
+    margin-bottom: 25px;
+    color: #cbd5e1;
+}
+
+/* ===== Modern Resume Button ===== */
+/* ===== Download Resume Button ===== */
+.download {
+    text-align: center;
+    margin-top: 60px;
+}
+
+.btn {
+    padding: 15px 40px;
+    font-size: 16px;
+    font-weight: bold;
+    background: linear-gradient(to right, #1e90ff, #0077b6);
+    color: #ffffff;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 119, 182, 0.6);
+}
+
+
+
+
+/* ===== Responsive ===== */
+@media (max-width: 900px) {
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .hero-text hr {
+        margin: 15px auto;
+    }
+
+    .hero-text h1 {
+        font-size: 38px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-image img {
+        width: 180px;
+        height: 180px;
+    }
+
+    .hero-text h1 {
+        font-size: 26px;
+    }
+
+    .hero-text p {
+        font-size: 16px;
+    }
+
+
+    .btn {
+        font-size: 14px;
+        padding: 10px 22px;
+    }
+}

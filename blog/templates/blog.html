@@ -1,0 +1,49 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>My Simple Blog</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="{% static 'css/blog.css' %}">
+</head>
+
+<body>
+
+{% include 'nav.html' %}
+
+<main class="page-content">
+    <div class="Certificate">
+
+        {% for certificate in certificates %}
+            <div class="card">
+
+                {% if certificate.image %}
+                    <img src="{{ certificate.image.url }}" alt="{{ certificate.title }}">
+                {% endif %}
+
+                <h3>{{ certificate.title }}</h3>
+
+                <p>{{ certificate.description }}</p>
+
+                {% if certificate.tech %}
+                    <div class="tech">
+                        <strong>Tech Stack:</strong> {{ certificate.tech }}
+                    </div>
+                {% endif %}
+
+            </div>
+        {% empty %}
+            <p class="no-certificate">No certificate added yet.</p>
+        {% endfor %}
+
+    </div>
+</main>
+
+{% include 'footer.html' %}
+
+</body>
+</html>
